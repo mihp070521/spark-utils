@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spark-utils"
+version = "0.1.0"
+description = "PySpark utility functions for common data engineering tasks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pyspark>=3.4"]
+
+[project.optional-dependencies]
+delta = ["delta-spark>=2.4"]
+dev = ["pytest>=7.0", "pytest-spark>=0.6"]
